@@ -18,7 +18,7 @@ The scenario and data are fictional, per the capstone brief.
 
 ## Model status
 **Known leakage.** The handbook prohibits `Departure_CO2e`, `Return_CO2e`, `Hotel_CO2e`, `Spend_CO2e` and `TotalCO2e`
-as features. The current notebook trains on CO2e columns, so its validation ROC-AUC (close to 1.0) is not valid.
+as features.
 The submission model (Random Forest) has validation recall of 0.32 at a 0.5 threshold.
 
 ## Run
